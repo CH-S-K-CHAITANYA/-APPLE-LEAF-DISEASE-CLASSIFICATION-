@@ -1,0 +1,12 @@
+Model Version: v1
+Training Date: 2026-05-02 18:55:48
+
+Dataset Configuration:
+  - Image Size: 128x128
+  - Training Samples: 7771
+  - Validation Samples: 1943
+  - Total Features: 774
+
+Model Performance:
+  Decision Tree Accuracy: 87.29%
+  Naive Bayes Accuracy: 50.59%
